@@ -1,3 +1,4 @@
+
 # Input and Output
 language = input("What is your favorite programming language? ")
 print(language)
@@ -27,3 +28,4 @@ help(myclass)
 # this syntax error came when u mispelled, forgetting, forgetting quotation, orwrong symbols, or wrong indentation, or wrong syntax.
 
 #This was the end of my practice of the Section-01-Python Programming Basics. 
+
