@@ -62,3 +62,13 @@ age += 1
 x,y,z = 10, 20,30
 # print all variables iin a formatted way
 print(f"Name: {name}\nAge: {age}\nCity: {city}\nX: {x}\nY: {y}\nZ: {z}")
+
+# basic math operations
+print(12-5)
+print(4*7)
+print(type(16/4))
+print(17//6)
+print(3*5)
+print(4*6+8/4-9)
+
+# Global and Local Variables
