@@ -72,3 +72,7 @@ print(3*5)
 print(4*6+8/4-9)
 
 # Global and Local Variables
+# Global values are defined outside of a function and can be accessed anywhere in the code, 
+# also before a variable is defined, we write global in front of it to make it global,  
+# while local values are defined inside a function and can only be accessed within that function.
+# while for local values, we just make the variable where we need it like inside a function, and it will be local to that function.
