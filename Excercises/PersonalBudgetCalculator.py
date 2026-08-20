@@ -17,3 +17,4 @@ remaining_budget = income - total_expenses
 # Step 5: Display Results
 print("Total Income:", income,"$")
 print("Total expenses:", total_expenses,"$")
+print("Remaining budget:", remaining_budget,"$")
