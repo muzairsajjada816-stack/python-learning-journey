@@ -28,3 +28,27 @@ print("User input:", user_input)
 apples = int(user_input)  # type casting from string to int
 apples_needed = 10-apples
 print("Apples needed:", apples_needed)
+
+# Introduction to strings 
+# string are used to store or manipulate text
+# single qoutes:
+print('hello') 
+# double qoutes:
+print("hello")
+# triple qoutes:
+print("""hello""")
+# can not change individual characters directly in string
+# u can use + to combine two text together like and called concentanation
+print("hello" + " World") 
+# we can use * operator to multiple the string
+print("hi" * 2)
+# we have many functions for strings like
+print("PyTYhon".lower()) 
+print("PyTyhon".upper()) 
+# .strip remove extra spaces 
+print("  hello  ".strip()) 
+# for condition on string there are some functions also i will tell u two 
+print("python".startswith('py'))
+print("python".endswith("on"))
+
+# string slicing techniques
