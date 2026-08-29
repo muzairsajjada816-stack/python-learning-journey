@@ -1,3 +1,4 @@
+'''
 x = 10 
 print(type(x))
 
@@ -50,5 +51,13 @@ print("  hello  ".strip())
 # for condition on string there are some functions also i will tell u two 
 print("python".startswith('py'))
 print("python".endswith("on"))
-
+'''
 # string slicing techniques
+text = "I am Uzair"
+print(text[0:10])
+print(text[5:8])
+print(text[-10:])
+print(text[0:12:2])
+print(text[::-1])
+
+# using escape characters in strings
