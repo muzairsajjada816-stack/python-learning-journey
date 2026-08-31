@@ -61,3 +61,14 @@ print(text[0:12:2])
 print(text[::-1])
 
 # using escape characters in strings
+# \n
+# \t
+# \\
+# 
+# 
+
+
+import re 
+text = "Contact me at 123-456-7890 for more details"
+pattern = r"\d{3}-\d{3}-\d{4}"
+print(re.search(pattern, text).group())
